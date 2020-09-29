@@ -1,4 +1,4 @@
-
+$$
 ---
 header-includes:
   - \usepackage{algorithm2e}
@@ -28,3 +28,4 @@ Just a sample algorithmn
 }
 \caption{While loop with If/Else condition}
 \end{algorithm} 
+$$
